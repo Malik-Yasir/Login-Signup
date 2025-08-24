@@ -1,0 +1,11 @@
+body{
+    font-family: arial, sans-serif;
+    color: white;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: auto;
+    background-image: url("/image(3).png");
+    background-size: cover;
+}
