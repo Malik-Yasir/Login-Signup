@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import styles from "./SignUp.module.css";
+import styles from "./Signup.module.css";
 import { MdEmail } from "react-icons/md";
 import { FaUser, FaLock } from "react-icons/fa";
 import { Link } from "react-router-dom";
